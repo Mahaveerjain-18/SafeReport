@@ -1,0 +1,81 @@
+mahaveerjain@mahaveers-MacBook-Pro ~ % mkdir git_lab
+mahaveerjain@mahaveers-MacBook-Pro ~ % pwd
+/Users/mahaveerjain
+mahaveerjain@mahaveers-MacBook-Pro ~ % ls
+Applications    Documents       Library         Music           Public          python_practice
+Desktop         Downloads       Movies          Pictures        git_lab         react-project
+mahaveerjain@mahaveers-MacBook-Pro ~ % cd git_lab
+
+mahaveerjain@mahaveers-MacBook-Pro git_lab % git init
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint:   git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint:   git branch -m <name>
+hint:
+hint: Disable this message with git config set advice.defaultBranchName false
+Initialized empty Git repository in /Users/mahaveerjain/git_lab/.git/
+mahaveerjain@mahaveers-MacBook-Pro git_lab % ls -a 
+.       ..      .git
+mahaveerjain@mahaveers-MacBook-Pro git_lab % git remote add origin https://github.com/Mahaveer-Jain18/git_mother.git
+mahaveerjain@mahaveers-MacBook-Pro git_lab % touch index.html index.css index.js
+mahaveerjain@mahaveers-MacBook-Pro git_lab % ls
+index.css       index.html      index.js
+mahaveerjain@mahaveers-MacBook-Pro git_lab % git add .
+mahaveerjain@mahaveers-MacBook-Pro git_lab % git commit -m added three files
+[master (root-commit) 69ad083] added three files
+ 3 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 index.css
+ create mode 100644 index.html
+ create mode 100644 index.js
+mahaveerjain@mahaveers-MacBook-Pro git_lab % git push -u origin main          
+error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/Mahaveer-Jain18/git_mother.git'
+mahaveerjain@mahaveers-MacBook-Pro git_lab % git push origin master
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Delta compression using up to 10 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 239 bytes | 239.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Mahaveer-Jain18/git_mother.git
+ * [new branch]      master -> master
+mahaveerjain@mahaveers-MacBook-Pro git_lab % echo this is index.html > index.html
+mahaveerjain@mahaveers-MacBook-Pro git_lab % cat index.html
+this is index.html
+mahaveerjain@mahaveers-MacBook-Pro git_lab % git add .
+mahaveerjain@mahaveers-MacBook-Pro git_lab % git -m text hai
+unknown option: -m
+usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]
+           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+mahaveerjain@mahaveers-MacBook-Pro git_lab % git origin master
+git: 'origin' is not a git command. See 'git --help'.
+mahaveerjain@mahaveers-MacBook-Pro git_lab % git push origin master 
+Everything up-to-date
+mahaveerjain@mahaveers-MacBook-Pro git_lab % echo this is index.html > index.html
+mahaveerjain@mahaveers-MacBook-Pro git_lab % git commit -m text                  
+[master 2d9899a] text
+ 1 file changed, 1 insertion(+)
+mahaveerjain@mahaveers-MacBook-Pro git_lab % git push origin master
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 10 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 297 bytes | 297.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Mahaveer-Jain18/git_mother.git
+   69ad083..2d9899a  master -> master
+mahaveerjain@mahaveers-MacBook-Pro git_lab % 
+mahaveerjain@mahaveers-MacBook-Pro git_lab % git checkout -b index.html
+Switched to a new branch 'index.html'
+mahaveerjain@mahaveers-MacBook-Pro git_lab % touch hi.html
+mahaveerjain@mahaveers-MacBook-Pro git_lab % 
