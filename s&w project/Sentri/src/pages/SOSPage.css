@@ -1,0 +1,153 @@
+.sos-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: linear-gradient(135deg, #B71C1C 0%, #E84545 50%, #FF6B6B 100%);
+  overflow: hidden;
+}
+
+.sos-page__back {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  z-index: 10;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+
+.sos-page__back:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.08);
+}
+
+.sos-page__back:active {
+  transform: scale(0.95);
+}
+
+.sos-page__overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent 30%, rgba(0,0,0,0.3) 100%);
+}
+
+.sos-page__content,
+.sos-page__confirmed {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 40px;
+}
+
+/* Pulse Container */
+.sos-page__pulse-container {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 40px;
+}
+
+.sos-page__ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  animation: sosPulse 2.5s ease-out infinite;
+}
+
+.sos-page__ring--2 { animation-delay: 0.5s; }
+.sos-page__ring--3 { animation-delay: 1s; }
+
+.sos-page__button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: white;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+}
+
+.sos-page__button:hover {
+  transform: translate(-50%, -50%) scale(1.05);
+  box-shadow: 0 12px 50px rgba(0, 0, 0, 0.35);
+}
+
+.sos-page__button--pressed {
+  background: rgba(255, 255, 255, 0.3);
+  cursor: default;
+}
+
+.sos-page__button-text {
+  font-size: 2.5rem;
+  color: var(--accent-red);
+  letter-spacing: 0.1em;
+}
+
+.sos-page__button--pressed .sos-page__button-text {
+  color: white;
+}
+
+.sos-page__title {
+  color: white;
+  margin-bottom: 12px;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.sos-page__desc {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.1rem;
+  max-width: 440px;
+  margin: 0 auto 24px;
+  line-height: 1.7;
+}
+
+.sos-page__address {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-pill);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+}
+
+/* Confirmed */
+.sos-page__confirmed-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+}
+
+.sos-page__id {
+  display: inline-flex;
+  padding: 8px 20px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-pill);
+  color: white;
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
